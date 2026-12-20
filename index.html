@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Management System</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 min-h-screen p-6">
+
+    <div class="max-w-4xl mx-auto">
+
+        <h1 class="text-3xl font-bold text-center text-blue-600 mb-8">
+            Student Management System
+        </h1>
+
+        <div class="bg-white p-6 rounded-xl shadow mb-6">
+
+            <h2 class="text-xl font-bold mb-4">
+                Add New Student
+            </h2>
+
+            <input id="name" type="text"
+                placeholder="Student Name"
+                class="w-full border p-3 rounded mb-3">
+
+            <input id="email" type="email"
+                placeholder="Student Email"
+                class="w-full border p-3 rounded mb-3">
+
+            <input id="course" type="text"
+                placeholder="Student Course"
+                class="w-full border p-3 rounded mb-3">
+
+            <button onclick="addStudent()"
+                class="bg-blue-600 text-white px-6 py-3 rounded hover:bg-blue-700">
+                Add Student
+            </button>
+
+        </div>
+
+        <input id="search" type="text"
+            placeholder="Search student..."
+            oninput="displayStudents()"
+            class="w-full border p-3 rounded mb-4">
+
+        <div class="bg-white p-6 rounded-xl shadow">
+
+            <h2 class="text-xl font-bold mb-4">
+                Student List
+            </h2>
+
+            <div id="studentList"></div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
